@@ -1,0 +1,25 @@
+{
+  "name": "Мелодия Тани",
+  "short_name": "Мелодия Тани",
+  "description": "Музыкальный 2D-платформер про Таню, фортепиано и волшебные ноты.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1a1018",
+  "theme_color": "#2a1824",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
